@@ -1,0 +1,25 @@
+# Local configuration and secrets
+.env
+.env.*
+!example.env
+
+# Customer or project documents and local indexes
+source_documents/
+db/
+data/
+
+# Downloaded language models and generated artifacts
+*.bin
+*.ggml
+*.gguf
+*.safetensors
+*.log
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local operating-system files
+.DS_Store
